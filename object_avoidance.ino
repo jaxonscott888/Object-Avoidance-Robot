@@ -64,7 +64,6 @@ void loop() {
   do{
     distanceToObject = senseDistance();
     forward();
-
   }while(distanceToObject > 20);
   stop();
   delay(1000);
